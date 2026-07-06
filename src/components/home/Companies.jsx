@@ -9,7 +9,7 @@ const Companies = () => {
   useEffect(() => {
     const fetchCompanies = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/company", {
+        const res = await fetch("https://hirehub-backend-qofn.onrender.com/api/company", {
           credentials: "include",
         });
 

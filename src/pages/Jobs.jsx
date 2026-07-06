@@ -20,7 +20,7 @@ const Jobs = () => {
       if (search.trim()) params.append("search", search.trim());
 
       const res = await fetch(
-        `http://localhost:5000/api/job/search?${params.toString()}`,
+        `https://hirehub-backend-qofn.onrender.com/api/job/search?${params.toString()}`,
         { credentials: "include" }
       );
 

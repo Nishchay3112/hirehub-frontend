@@ -27,7 +27,7 @@ const EditJob = () => {
   const fetchJob = async () => {
     try {
       const res = await fetch(
-        `http://localhost:5000/api/job/${id}`,
+        `https://hirehub-backend-qofn.onrender.com/api/job/${id}`,
         {
           credentials: "include",
         }
@@ -75,7 +75,7 @@ const EditJob = () => {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/job/${id}`,
+        `https://hirehub-backend-qofn.onrender.com/api/job/${id}`,
         {
           method: "PUT",
           headers: {

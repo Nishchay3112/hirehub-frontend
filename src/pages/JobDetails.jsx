@@ -16,7 +16,7 @@ const JobDetails = () => {
     const fetchJob = async () => {
       try {
         const res = await fetch(
-          `http://localhost:5000/api/job/${id}`,
+          `https://hirehub-backend-qofn.onrender.com/api/job/${id}`,
           {
             credentials: "include",
           }
@@ -50,7 +50,7 @@ const JobDetails = () => {
       }
 
       const res = await fetch(
-        `http://localhost:5000/api/application/apply/${id}`,
+        `https://hirehub-backend-qofn.onrender.com/api/application/apply/${id}`,
         {
           method: "POST",
           credentials: "include",

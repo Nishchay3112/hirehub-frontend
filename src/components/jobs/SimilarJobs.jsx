@@ -19,7 +19,7 @@ const SimilarJobs = ({ currentJob }) => {
         }).toString();
 
         const res = await fetch(
-          `http://localhost:5000/api/job?${query}`,
+          `https://hirehub-backend-qofn.onrender.com/api/job?${query}`,
           {
             credentials: "include",
           }

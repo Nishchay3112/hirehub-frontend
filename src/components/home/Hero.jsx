@@ -10,7 +10,7 @@ const Hero = () => {
   useEffect(() => {
     const fetchUser = async () => {
       try {
-        const res = await fetch("http://localhost:5000/me", {
+        const res = await fetch("https://hirehub-backend-qofn.onrender.com/me", {
           credentials: "include",
         });
 
@@ -61,26 +61,26 @@ const Hero = () => {
             </button>
 
             {
-              user ? 
+              user ?
                 <button
                   className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition"
-                  onClick={()=>{
-                    if(user.role === "recruiter"){
+                  onClick={() => {
+                    if (user.role === "recruiter") {
                       navigate('/recruiter/dashboard');
                     }
-                    else{
+                    else {
                       navigate('/student/dashboard');
                     }
                   }}>
-                  View DashBoard 
+                  View DashBoard
                 </button>
-              :
-              <button
-              onClick={() => navigate("/signup")}
-              className="border border-slate-300 text-slate-700 hover:bg-slate-100 px-6 py-3 rounded-lg font-medium transition"
-              >
-              Get Started
-            </button>
+                :
+                <button
+                  onClick={() => navigate("/signup")}
+                  className="border border-slate-300 text-slate-700 hover:bg-slate-100 px-6 py-3 rounded-lg font-medium transition"
+                >
+                  Get Started
+                </button>
             }
 
 

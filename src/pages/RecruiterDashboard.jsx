@@ -15,7 +15,7 @@ const RecruiterDashboard = () => {
   const fetchApplicationsForJob = async (jobId) => {
     try {
       const res = await fetch(
-        `http://localhost:5000/api/application/job/${jobId}`,
+        `https://hirehub-backend-qofn.onrender.com/api/application/job/${jobId}`,
         {
           credentials: "include",
         }
@@ -38,7 +38,7 @@ const RecruiterDashboard = () => {
   const updateStatus = async (applicationId, status) => {
     try {
       const res = await fetch(
-        `http://localhost:5000/api/application/status/${applicationId}`,
+        `https://hirehub-backend-qofn.onrender.com/api/application/status/${applicationId}`,
         {
           method: "PUT",
           headers: {
@@ -70,7 +70,7 @@ const RecruiterDashboard = () => {
   const fetchDashboardData = async () => {
     try {
       const res = await fetch(
-        "http://localhost:5000/api/job/admin/jobs",
+        "https://hirehub-backend-qofn.onrender.com/api/job/admin/jobs",
         {
           method: "GET",
           credentials: "include",

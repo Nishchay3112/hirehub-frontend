@@ -14,7 +14,7 @@ const ManageJob = () => {
       setError("");
 
       const res = await fetch(
-        "http://localhost:5000/api/job/admin/jobs",
+        "https://hirehub-backend-qofn.onrender.com/api/job/admin/jobs",
         {
           credentials: "include",
         }
@@ -48,7 +48,7 @@ const ManageJob = () => {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/job/${id}`,
+        `https://hirehub-backend-qofn.onrender.com/api/job/${id}`,
         {
           method: "DELETE",
           credentials: "include",

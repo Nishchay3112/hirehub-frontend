@@ -27,7 +27,7 @@ const PostJob = () => {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:5000/api/job/post", {
+      const res = await fetch("https://hirehub-backend-qofn.onrender.com/api/job/post", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

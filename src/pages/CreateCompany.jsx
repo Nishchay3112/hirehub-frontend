@@ -23,7 +23,7 @@ const CreateCompany = () => {
       setMessage("");
 
       const res = await fetch(
-        "http://localhost:5000/api/company/register",
+        "https://hirehub-backend-qofn.onrender.com/api/company/register",
         {
           method: "POST",
           headers: {

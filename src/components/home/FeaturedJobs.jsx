@@ -12,7 +12,7 @@ const FeaturedJobs = () => {
   useEffect(() => {
     const fetchFeaturedJobs = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/job", {
+        const res = await fetch("https://hirehub-backend-qofn.onrender.com/api/job", {
           credentials: "include",
         });
 
